@@ -8,3 +8,4 @@ cp students.csv students_test.csv
 psql --username=freecodecamp --dbname=students
 ./insert_data.sh
 psql --username=freecodecamp --dbname=students
+./insert_data.sh
