@@ -1,1 +1,2 @@
 ./insert_data.sh
+psql --username=freecodecamp --dbname=students
